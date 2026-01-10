@@ -9,7 +9,7 @@ public class SnakeToCamel {
         boolean isFirstWord = true;
         for (int i = 0; i < str.length(); i++) {
             char c = str.charAt(i);
-            if (c == separator) {
+            if (c == separator || Character.isWhitespace(c)) {
                 if (!isFirstWord) {
                     needToCapitalize = true;
                 }

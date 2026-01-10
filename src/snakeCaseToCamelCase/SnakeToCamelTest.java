@@ -15,7 +15,6 @@ class SnakeToCamelTest {
         assertEquals("snakeToCamel", SnakeToCamel.convert("___SNAKE___to___camel___"));
         assertEquals("word", SnakeToCamel.convert("WORd"));
         assertEquals("!@#$%", SnakeToCamel.convert("!@#$%"));
-
-
+        assertEquals("asvFghIop", SnakeToCamel.convert("asv__ fgh_iop_"));
     }
 }
